@@ -1,0 +1,12 @@
+{
+  "primary_rows": 18249,
+  "regions": 54,
+  "secondary_rows": 20,
+  "matched": 20,
+  "primary_secondary_key_overlap": 12,
+  "mean_prices": {
+    "conventional": 1.1580396668858208,
+    "organic": 1.6539986846432095
+  },
+  "organic_premium_pct": 42.82746368188861
+}
